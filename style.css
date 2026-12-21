@@ -167,7 +167,7 @@ a {
     align-items: center;
     background:
     linear-gradient(90deg, rgba(8,35,22,0.94), rgba(8,35,22,0.55), rgba(8,35,22,0.15)),
-    url('../images/hero1.jpg');
+    url('image/hero1.jpg');
 
     background-size: cover;
     background-position: center;
@@ -532,7 +532,7 @@ a {
 .cta-section {
     background:
     linear-gradient(90deg, rgba(13,55,34,0.97), rgba(13,55,34,0.90)),
-    url('../images/hero2.jpg');
+    url('image/hero2.jpg');
 
     background-size: cover;
     background-position: center;
@@ -591,13 +591,20 @@ a {
    PREMIUM CHETAK FOOTER
 ================================= */
 
+/* FOOTER BACKGROUND IMAGE */
+
 .premium-footer {
     background:
-        linear-gradient(rgba(5, 55, 37, 0.94), rgba(5, 55, 37, 0.96)),
-        url("../images/footer-bg.jpg");
+        linear-gradient(
+            rgba(5, 55, 37, 0.82),
+            rgba(5, 55, 37, 0.90)
+        ),
+      url("image/footer-bg.jpg");
 
     background-size: cover;
     background-position: center;
+    background-repeat: no-repeat;
+
     color: #ffffff;
     position: relative;
     overflow: hidden;
@@ -1002,7 +1009,7 @@ a {
     align-items: center;
     background:
     linear-gradient(rgba(9,42,26,0.88), rgba(9,42,26,0.88)),
-    url('../images/hero2.jpg');
+    url('image/hero2.jpg');
 
     background-size: cover;
     background-position: center;
@@ -2485,54 +2492,6 @@ a {
         padding: 28px 20px;
     }
 }
-/* GOOGLE MAP FULL WIDTH FIX */
-
-.map-section {
-    width: 100%;
-    padding: 60px 0;
-    background: #f5f9f5;
-}
-
-.map-section .container {
-    width: 100%;
-    max-width: 100%;
-    padding: 0 25px;
-    margin: 0 auto;
-}
-
-.map-container {
-    width: 100%;
-    height: 480px;
-    overflow: hidden;
-    border-radius: 18px;
-    border: 1px solid #e5eee5;
-    box-shadow: 0 10px 30px rgba(18, 61, 42, 0.12);
-}
-
-.map-container iframe {
-    display: block;
-    width: 100% !important;
-    height: 100% !important;
-    border: 0;
-}
-
-/* MOBILE RESPONSIVE */
-
-@media (max-width: 768px) {
-
-    .map-section {
-        padding: 40px 0;
-    }
-
-    .map-section .container {
-        padding: 0 15px;
-    }
-
-    .map-container {
-        height: 320px;
-        border-radius: 12px;
-    }
-}
 /* GOOGLE MAP PREMIUM DESIGN */
 
 .map-section {
@@ -2575,202 +2534,39 @@ a {
         border-radius: 14px;
     }
 }
-/* NAVBAR ALIGNMENT FIX */
+/* =================================
+   PREMIUM CHETAK FOOTER
+================================= */
+/* DESKTOP NAVBAR FIX */
+@media (min-width: 769px) {
+    .menu-toggle {
+        display: none !important;
+    }
 
-.nav-links {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 28px;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-}
+    .nav-links {
+        display: flex !important;
+        position: static;
+        flex-direction: row;
+        align-items: center;
+        gap: 28px;
+    }
 
-.nav-links a {
-    display: inline-block;
-    text-decoration: none;
-    white-space: nowrap;
-    font-size: 15px;
-    font-weight: 500;
-}
-
-.menu-toggle {
-    display: none;
+    .nav-btn {
+        display: inline-block !important;
+    }
 }
 
 /* MOBILE NAVBAR */
-
 @media (max-width: 768px) {
-
     .menu-toggle {
-        display: block;
-        cursor: pointer;
+        display: block !important;
     }
 
     .nav-links {
         display: none;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 18px;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        padding: 25px;
-        background: #ffffff;
-        box-shadow: 0 10px 20px rgba(0,0,0,0.08);
-        z-index: 999;
     }
 
-    .nav-links.active {
-        display: flex;
-    }
-}
-/* =================================
-   CHETAK NAVBAR FINAL FIX
-================================= */
-
-.header {
-    width: 100%;
-    background: #ffffff;
-    position: sticky;
-    top: 0;
-    z-index: 9999;
-}
-
-.navbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    min-height: 75px;
-    gap: 25px;
-}
-
-/* LOGO */
-
-.logo {
-    display: flex;
-    align-items: center;
-    gap: 12px;
-    text-decoration: none;
-    flex-shrink: 0;
-}
-
-.logo span {
-    font-size: 23px;
-    font-weight: 800;
-    color: #123d2a;
-    line-height: 1.2;
-}
-
-.logo small {
-    display: block;
-    font-size: 9px;
-    letter-spacing: 2px;
-    margin-top: 4px;
-}
-
-/* NAVIGATION */
-
-.nav-menu {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    gap: 25px;
-    flex: 1;
-}
-
-.nav-menu a {
-    text-decoration: none;
-    color: #333333;
-    font-size: 15px;
-    font-weight: 500;
-    white-space: nowrap;
-    transition: 0.3s;
-}
-
-.nav-menu a:hover,
-.nav-menu a.active {
-    color: #39834c;
-}
-
-/* ENQUIRY BUTTON */
-
-.nav-btn {
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 12px;
-    padding: 15px 23px;
-    background: #123d2a;
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 7px;
-    font-size: 14px;
-    font-weight: 600;
-    white-space: nowrap;
-    flex-shrink: 0;
-}
-
-.nav-btn:hover {
-    background: #39834c;
-}
-
-/* MOBILE BUTTON */
-
-.menu-btn {
-    display: none;
-    border: none;
-    background: transparent;
-    color: #123d2a;
-    font-size: 23px;
-    cursor: pointer;
-}
-
-/* TABLET AND MOBILE */
-
-@media (max-width: 900px) {
-
-    .navbar {
-        position: relative;
-        min-height: 70px;
-    }
-
-    .menu-btn {
-        display: block;
-    }
-
-    .nav-menu {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        background: #ffffff;
-        padding: 22px;
-        flex-direction: column;
-        align-items: flex-start;
-        gap: 20px;
-        box-shadow: 0 10px 20px rgba(0,0,0,0.08);
-    }
-
-    .nav-menu.active {
-        display: flex;
-    }
-
-    .nav-btn {
-        display: none;
-    }
-}
-
-@media (max-width: 480px) {
-
-    .logo span {
-        font-size: 19px;
-    }
-
-    .logo small {
-        font-size: 8px;
+    .nav-links.show {
+        display: flex !important;
     }
 }
